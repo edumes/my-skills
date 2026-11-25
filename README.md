@@ -61,16 +61,20 @@ Third-party skills are local copies. Upstream changes come in only after I revie
 
 | Skill | Source | Synced at | Local changes |
 |---|---|---|---|
-| simplify-code | [akitaonrails/my-skills](https://github.com/akitaonrails/my-skills/tree/master/simplify), adapted from [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/tree/main/skills/code-simplification) | `7b8a5e5` | Renamed from `simplify`; dropped `README.md` and `codemap.md`; added Addy's MIT license; removed the repo-specific "Guidance for This Repository" section. |
+| simplify-code | [alvinunreal/oh-my-opencode-slim](https://github.com/alvinunreal/oh-my-opencode-slim/tree/0261f05/src/skills/simplify) via [akitaonrails/my-skills](https://github.com/akitaonrails/my-skills/tree/master/simplify), adapted from [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/tree/main/skills/code-simplification) | `7b8a5e5` | Renamed from `simplify`; dropped `README.md` and `codemap.md`; added Addy's and oh-my-opencode-slim's MIT licenses; removed the repo-specific "Guidance for This Repository" section. |
 | humanizer | [blader/humanizer](https://github.com/blader/humanizer) | `8c307f3` | None (kept `SKILL.md`, `LICENSE`, `agents/openai.yaml`). |
-| excalidraw | [coleam00/excalidraw-diagram-skill](https://github.com/coleam00/excalidraw-diagram-skill), adapted for the [yctimlin/mcp_excalidraw](https://github.com/yctimlin/mcp_excalidraw) tools | n/a | Rewritten around the MCP tools. |
-| reflect | [akitaonrails/my-skills](https://github.com/akitaonrails/my-skills/tree/master/reflect) | `7b8a5e5` | Replaced OpenCode and oh-my-opencode-slim references with Claude Code and Codex equivalents (instruction files, transcripts, hooks, restart note). |
+| excalidraw | Ideas and outline from [coleam00/excalidraw-diagram-skill](https://github.com/coleam00/excalidraw-diagram-skill), rewritten for the [yctimlin/mcp_excalidraw](https://github.com/yctimlin/mcp_excalidraw) tools | n/a | Rewritten around the MCP tools. |
+| reflect | [alvinunreal/oh-my-opencode-slim](https://github.com/alvinunreal/oh-my-opencode-slim/tree/fc96073/src/skills/reflect) via [akitaonrails/my-skills](https://github.com/akitaonrails/my-skills/tree/master/reflect) | `7b8a5e5` | Replaced OpenCode and oh-my-opencode-slim references with Claude Code and Codex equivalents (instruction files, transcripts, hooks, restart note); added oh-my-opencode-slim's MIT `LICENSE`. |
 | ponytail | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail) | `09c434a` | Only the main skill (kept `SKILL.md`, added the repo's MIT `LICENSE`); left out the companion skills and the plugin's activation hooks. |
 | council | [paveldevyatov/karpathy-llm-council-skill](https://github.com/paveldevyatov/karpathy-llm-council-skill), from [karpathy/llm-council](https://github.com/karpathy/llm-council) | `afa44d3` | Renamed from `karpathy-llm-council`; convenes only when asked instead of on any high-stakes call; added the upstream MIT `LICENSE`. |
 
 To update a skill: clone its source, diff it against `skills/<name>`, apply what I want to keep, and update the commit in this table.
 
-`coleam00/excalidraw-diagram-skill` and `akitaonrails/my-skills` have no license file. Check that before publishing this repository.
+`coleam00/excalidraw-diagram-skill` has no license, so `excalidraw` keeps only its ideas and outline, none of its prose.
+
+## License
+
+[MIT](LICENSE). Skill directories that ship their own license files stay under those licenses.
 
 ## References
 
