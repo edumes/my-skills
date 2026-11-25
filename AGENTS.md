@@ -2,7 +2,7 @@
 
 ## Who you're working with
 
-> Eduardo Santa Rosa (GitHub: `edumes`) is a Brazilian software engineer in the `America/Sao_Paulo` time zone. Eduardo works on macOS with Claude Code and Codex. Personal projects live in `~/Projects/personal` and span web apps, AI tools and games; work projects live in `~/Projects/work`. TODO: role, years of experience, main languages, frameworks, and infrastructure.
+> Eduardo Santarosa (GitHub: `edumes`) is a Brazilian software engineer in the `America/Sao_Paulo` time zone. Eduardo works on macOS with Claude Code and Codex. Personal projects live in `~/Projects/personal`; work projects live in `~/Projects/work`
 
 ## Skills to use
 
