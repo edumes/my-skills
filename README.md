@@ -30,6 +30,7 @@ Each directory under `skills/` has a `SKILL.md` entry point ([Agent Skills speci
 | [ponytail](skills/ponytail/SKILL.md) | Pushes coding work toward the smallest complete change: YAGNI, reuse, and stdlib or platform features before new code. Levels: lite, full, ultra. |
 | [generalize](skills/generalize/SKILL.md) | Turns code that keeps being rewritten into one generic implementation that each case declares, and audits a codebase for that repetition. Proposes before building. |
 | [test-app](skills/test-app/SKILL.md) | Tests a project's app through its real UI, with Playwright for browser targets and Computer Use for native desktop apps, reports results with evidence, and offers to turn the passing flows into Playwright tests. |
+| [council](skills/council/SKILL.md) | Convenes a council of subagents on a judgment call: independent answers, anonymized peer review, and a chairman's synthesis that names where the bench split. Runs only when asked. |
 
 ### Excalidraw MCP server
 
@@ -65,6 +66,7 @@ Third-party skills are local copies. Upstream changes come in only after I revie
 | excalidraw | [coleam00/excalidraw-diagram-skill](https://github.com/coleam00/excalidraw-diagram-skill), adapted for the [yctimlin/mcp_excalidraw](https://github.com/yctimlin/mcp_excalidraw) tools | n/a | Rewritten around the MCP tools. |
 | reflect | [akitaonrails/my-skills](https://github.com/akitaonrails/my-skills/tree/master/reflect) | `7b8a5e5` | Replaced OpenCode and oh-my-opencode-slim references with Claude Code and Codex equivalents (instruction files, transcripts, hooks, restart note). |
 | ponytail | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail) | `09c434a` | Only the main skill (kept `SKILL.md`, added the repo's MIT `LICENSE`); left out the companion skills and the plugin's activation hooks. |
+| council | [paveldevyatov/karpathy-llm-council-skill](https://github.com/paveldevyatov/karpathy-llm-council-skill), from [karpathy/llm-council](https://github.com/karpathy/llm-council) | `afa44d3` | Renamed from `karpathy-llm-council`; convenes only when asked instead of on any high-stakes call; added the upstream MIT `LICENSE`. |
 
 To update a skill: clone its source, diff it against `skills/<name>`, apply what I want to keep, and update the commit in this table.
 
