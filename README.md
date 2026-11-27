@@ -12,6 +12,7 @@ Run `make link` once per machine, and again after adding a skill. It symlinks th
 |---|---|---|
 | Claude Code | `~/.claude/CLAUDE.md` | `~/.claude/skills/` |
 | Codex | `~/.codex/AGENTS.md` | `~/.codex/skills/` |
+| Antigravity | `~/.gemini/GEMINI.md` | `~/.gemini/config/skills/` |
 
 Edits to existing files reach the agents through the links; restart a running agent to pick up a new skill.
 
